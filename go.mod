@@ -1,0 +1,3 @@
+module EMAIL_VERIFIER
+
+go 1.25.1
